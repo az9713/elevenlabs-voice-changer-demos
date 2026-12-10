@@ -1,0 +1,7 @@
+*.mp3 binary
+*.mp4 binary
+*.wav binary
+*.opus binary
+*.ulaw binary
+*.alaw binary
+*.pcm binary

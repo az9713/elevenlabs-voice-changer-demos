@@ -1,0 +1,30 @@
+https://elevenlabs.io/docs/eleven-api/guides/cookbooks/voice-changer
+
+https://www.youtube.com/watch?v=4kjsPvttfi8
+
+Transcript
+
+Search transcript
+Search transcript
+
+0:000 secondsGather around, travelers. I'll tell you how the dragon fell. Right. So, it started with a very small fire. That's
+0:088 secondsme playing the bard in a game. I know exactly how the line should go, and I can perform it. I don't sound like an ancient wizard, though.
+0:1616 secondsGather around, travelers. I'll tell you how the dragon fell. Right. So, it started with a very small fire.
+0:2323 secondsThat's the same take played by a wizard from the voice library. It has my timing and my pauses and the second line is still a whisper. We made that with voice
+0:3232 secondschanger v2, a new voice conversion model in 11 creative and 11 API. It sounds closer to the voice you pick. It can
+0:4040 secondssing and you decide how much of your performance it keeps. It runs on the same endpoint as before. You send a post request to voice changer with the
+0:4747 secondswizard's voice ID in the path and my take as the audio file. Then you set the model ID to 11 voice changer v2 and the
+0:5555 secondswizards take streams back. Ask for wave 48,000 and you get 48 kHz wave, the rate V2 renders at. But a bard doesn't only tell the story, the bard sings it, too.
+1:061 minute, 6 secondsVoice changer v2 is the first 11 Labs voice changer that sings.
+1:121 minute, 12 secondsAround [singing] travelers, I'll tell you how the dragon fell. Send it a sung take and it keeps your melody and gives it the wizard's voice.
+1:221 minute, 22 secondsGather around [singing] travelers. I'll tell you how the dragon fell.
+1:301 minute, 30 secondsSome takes vary by style and some dynamics like falsetto don't carry over.
+1:341 minute, 34 secondsSo generate a few and keep the best. In 11 creative singing is a toggle with a pitch slider. Either way, the wizard follows my melody and my timing.
+1:431 minute, 43 secondsSometimes you want the wizard's own delivery instead. That's what the melody and cadence controls are for. Each one sets whether the output leans on your
+1:511 minute, 51 secondstake or on the voice you picked. Lean on your take and the wizard keeps your phrasing. Lean on the wizard and the line picks up more of the wizard's own
+1:581 minute, 58 secondsdelivery. That's how you take a recording and get a wizard's voice that follows the same cadence. Voice changer v2 is available in 11 creative and 11
+2:072 minutes, 7 secondsAPI with the model ID 11 voice changer v2. To learn more, check the voice changer quickart.
+
+All
+
+Fro

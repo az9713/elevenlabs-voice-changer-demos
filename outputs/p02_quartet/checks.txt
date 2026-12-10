@@ -1,0 +1,6 @@
+PASS  lead keeps the sung key (singing mode, shift 0)  (input 176 Hz, lead 176 Hz, +0.00 st)
+PASS  third_lily sits +4 semitones from the lead  (measured +4.00 st)
+PASS  fifth_jessica sits +7 semitones from the lead  (measured +7.02 st)
+PASS  bass_nathaniel sits -12 semitones from the lead  (measured -11.89 st)
+INFO  seed 1 twice vs seed 1 and seed 2 (informational: docs promise best effort only)  (spectrogram correlation same-seed 0.947, different-seed 0.949)
+PASS  quartet mix built  (20.08s)

@@ -1,0 +1,29 @@
+{
+ "previews": [
+  {
+   "generated_voice_id": "rWVmIV81iY3IqWDXAfMV",
+   "media_type": "audio/mpeg",
+   "duration_secs": 13.611625,
+   "language": "en",
+   "detected_labels": null,
+   "previews": null
+  },
+  {
+   "generated_voice_id": "derHjPpkofJEFuR0XDQ4",
+   "media_type": "audio/mpeg",
+   "duration_secs": 16.955291666666668,
+   "language": "en",
+   "detected_labels": null,
+   "previews": null
+  },
+  {
+   "generated_voice_id": "Yp8j9GyuQb58UqNqS9PN",
+   "media_type": "audio/mpeg",
+   "duration_secs": 14.81325,
+   "language": "en",
+   "detected_labels": null,
+   "previews": null
+  }
+ ],
+ "text": "\"Heh heh! Psst, over here, friend! Got just what you need, best prices in all the lands, guaranteed! Only the finest wares, fresh off the cart! What'll it be, eh? We can make a deal, a *great* deal, just for you!\""
+}

@@ -1,0 +1,1 @@
+{"detail":{"type":"validation_error","code":"invalid_parameters","message":"melody_strength applies to speech: singing keeps the song's melody and timing.","status":"invalid_parameters","request_id":"efcfcbc4794f77a5055c2248168a01cf","param":"melody_strength"}}

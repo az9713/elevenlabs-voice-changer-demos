@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="color-scheme" content="dark">
+<title>v1 vs v2 blind test</title><style>
+:root{color-scheme:dark}*{box-sizing:border-box}
+body{margin:0;background:#0f172a;color:#e2e8f0;font:16px/1.6 system-ui,Segoe UI,sans-serif}
+main{max-width:1060px;margin:0 auto;padding:32px 20px 80px}
+h1{font-size:2.1rem;margin:.2em 0}h2{margin-top:2.2em;border-bottom:1px solid #334155;padding-bottom:.3em;color:#fb923c}
+h3{color:#2dd4bf;margin-top:1.6em}a{color:#2dd4bf}p,li{color:#cbd5e1}.muted{color:#94a3b8}
+code{background:#1e293b;border:1px solid #334155;border-radius:4px;padding:1px 5px;font-size:.88em}
+pre{background:#1e293b;border:1px solid #334155;border-radius:8px;padding:14px;overflow:auto;font-size:.85em}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:.92em}
+th,td{border:1px solid #334155;padding:6px 9px;text-align:left;vertical-align:top}th{background:#1e293b;color:#e2e8f0}
+.card{background:#1e293b;border:1px solid #334155;border-radius:12px;padding:16px 20px;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.tile{background:#0f172a;border:1px solid #334155;border-radius:8px;padding:8px}
+.tile b{display:block;font-size:.85em;color:#e2e8f0;margin-bottom:4px;word-break:break-all}
+audio,video{width:100%;height:36px}video{height:auto;max-width:480px}
+.pass{color:#2dd4bf}.fail{color:#fb923c}.warn{border-left:4px solid #fb923c}
+nav a{margin-right:12px;white-space:nowrap}
+</style></head><body><main>
+<p><a href="index.html#p09_v1_vs_v2">Back to the docs</a></p><h1>v1 vs v2: blind test</h1>
+<p>Each row is one take converted to George by both models. The order is random on every page load. Pick the one that
+sounds more like George, then reveal.</p><div id="t"></div><p id="score" class="muted"></p>
+<script>
+const D={"bard": ["../outputs/p09_v1_vs_v2/bard_v1.mp3", "../outputs/p09_v1_vs_v2/bard_v2.mp3"], "plain": ["../outputs/p09_v1_vs_v2/plain_v1.mp3", "../outputs/p09_v1_vs_v2/plain_v2.mp3"], "rushed": ["../outputs/p09_v1_vs_v2/rushed_v1.mp3", "../outputs/p09_v1_vs_v2/rushed_v2.mp3"], "sung_a": ["../outputs/p09_v1_vs_v2/sung_a_v1.mp3", "../outputs/p09_v1_vs_v2/sung_a_v2.mp3"], "sung_b": ["../outputs/p09_v1_vs_v2/sung_b_v1.mp3", "../outputs/p09_v1_vs_v2/sung_b_v2.mp3"]};let right=0,done=0;const t=document.getElementById('t');
+for(const [name,[v1,v2]] of Object.entries(D)){const flip=Math.random()<.5,a=flip?v2:v1,b=flip?v1:v2;
+ const c=document.createElement('div');c.className='card';
+ c.innerHTML=`<b>${name}</b><div class=grid><div class=tile><b>A</b><audio controls src="${a}"></audio><button>A sounds more like George</button></div><div class=tile><b>B</b><audio controls src="${b}"></audio><button>B sounds more like George</button></div></div><p class=muted></p>`;
+ const [ba,bb]=c.querySelectorAll('button');const out=c.querySelector('p');
+ const pick=x=>{const isV2=(x==='A')===flip;done++;right+=isV2;out.textContent=`A = ${flip?'v2':'v1'}, B = ${flip?'v1':'v2'}. You picked ${isV2?'v2':'v1'}.`;
+  ba.disabled=bb.disabled=true;document.getElementById('score').textContent=`You preferred v2 in ${right} of ${done}.`};
+ ba.onclick=()=>pick('A');bb.onclick=()=>pick('B');t.appendChild(c);}
+</script></main></body></html>

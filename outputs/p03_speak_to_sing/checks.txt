@@ -1,0 +1,1 @@
+FAIL  singing mode raises held-note share above speech mode  (plain 0.23, george_singing 0.20, george_speech 0.19, lily_singing_up5 0.12; real sung input 0.63)

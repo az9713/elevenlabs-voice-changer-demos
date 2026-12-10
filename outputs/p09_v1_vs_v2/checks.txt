@@ -1,0 +1,6 @@
+PASS  10 takes returned audio  (10 files)
+PASS  sung_a: v2 singing keeps the sung key (within 1 semitone)  (v1 -6.07 st, v2 +0.00 st)
+PASS  sung_a: v2 holds the notes at least as well as v1  (held-note share: input 0.54, v1 0.55, v2 0.57)
+PASS  sung_b: v2 singing keeps the sung key (within 1 semitone)  (v1 -4.35 st, v2 +0.00 st)
+PASS  sung_b: v2 holds the notes at least as well as v1  (held-note share: input 0.73, v1 0.67, v2 0.71)
+INFO  which model sounds closer to George  (needs ears: docs/blind-test.html)

@@ -1,0 +1,1 @@
+{"detail":{"type":"validation_error","code":"invalid_parameters","message":"accent_strength is only supported by eleven_voice_changer_v2.","status":"invalid_parameters","request_id":"847389c4ad72e2293430d1aa6cafe3c3","param":"accent_strength"}}

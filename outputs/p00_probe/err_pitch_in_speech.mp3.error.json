@@ -1,0 +1,1 @@
+{"detail":{"type":"validation_error","code":"invalid_parameters","message":"pitch_shift_semitones applies to singing: in speech the voice's own melody and register are used.","status":"invalid_parameters","request_id":"e42253d8d8c88022507888a9823eb1b5","param":"pitch_shift_semitones"}}

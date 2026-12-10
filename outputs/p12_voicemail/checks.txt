@@ -1,0 +1,4 @@
+PASS  full: raw u-law at 8 kHz, same length as the prompt  (37120 bytes = 4.64s at 8000 samples/s, prompt 4.64s)
+PASS  greeting: raw u-law at 8 kHz, same length as the prompt  (44160 bytes = 5.52s at 8000 samples/s, prompt 5.52s)
+PASS  leave: raw u-law at 8 kHz, same length as the prompt  (37760 bytes = 4.72s at 8000 samples/s, prompt 4.72s)
+PASS  greeting: raw A-law at 8 kHz  (44160 bytes)

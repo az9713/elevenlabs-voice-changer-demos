@@ -1,0 +1,3 @@
+PASS  13 accent takes returned audio  (13 files)
+PASS  accent_strength 1 moves the sound further from strength 0 than a repeat call does (x2)  (spectral distance from strength 0: 0.0=0.000, 0.25=0.234, 0.5=0.596, 0.75=0.647, 1.0=0.896; identical repeat 0.049)
+INFO  which accent it sounds like  (not measurable here: needs a listener)

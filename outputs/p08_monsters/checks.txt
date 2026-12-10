@@ -1,0 +1,3 @@
+PASS  3 voices designed and saved to the account  (tree_spirit=O56caGZecyibTLTUAd7X, goblin_merchant=rWVmIV81iY3IqWDXAfMV, sea_witch=1Wt1Iu8oGyY80wpnYDGY)
+PASS  3 monster takes returned audio  (3 files)
+PASS  speech mode moves Nathaniel's pitch into each designed voice's register (within 2 semitones of its preview)  (Nathaniel 105 Hz; tree_spirit preview 286 -> take 308 Hz, goblin_merchant preview 296 -> take 281 Hz, sea_witch preview 333 -> take 350 Hz)

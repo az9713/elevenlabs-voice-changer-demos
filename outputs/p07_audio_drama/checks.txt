@@ -1,0 +1,4 @@
+PASS  all 10 lines converted  (10 lines)
+PASS  child voice sits higher than the blacksmith  (child 232 Hz, blacksmith 119 Hz)
+PASS  sage: cadence 1 changes the line length against cadence 0  (Nathaniel's [slowly] take 6.24s; cadence 0 -> 6.24s; cadence 1 -> 5.44s)
+PASS  scene assembled  (44.58s)

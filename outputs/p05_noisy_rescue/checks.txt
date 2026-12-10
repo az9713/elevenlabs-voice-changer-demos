@@ -1,0 +1,7 @@
+INFO  run-to-run jitter of this measure (cafe, flag off, called twice)  (0.000)
+PASS  cafe: flag on is closer to the no-noise reference by more than the run-to-run jitter  (spectrogram correlation with reference: off 0.925, on 0.929)
+INFO  cafe: noise-only lead-in level (informational)  (input -27.0 dB, flag off -90.6 dB, flag on -90.5 dB)
+PASS  car: flag on is closer to the no-noise reference by more than the run-to-run jitter  (spectrogram correlation with reference: off 0.921, on 0.928)
+INFO  car: noise-only lead-in level (informational)  (input -20.5 dB, flag off -90.5 dB, flag on -91.0 dB)
+PASS  blender: flag on is closer to the no-noise reference by more than the run-to-run jitter  (spectrogram correlation with reference: off 0.905, on 0.921)
+INFO  blender: noise-only lead-in level (informational)  (input -22.7 dB, flag off -90.6 dB, flag on -90.6 dB)

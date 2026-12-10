@@ -1,0 +1,6 @@
+PASS  all 17 conversions returned audio  (17 files)
+PASS  melody 0.0: cadence 0 keeps the input length  (in 9.28s, out 9.28s; cadence 1 -> 8.40s)
+PASS  melody 0.5: cadence 0 keeps the input length  (in 9.28s, out 9.28s; cadence 1 -> 8.40s)
+PASS  melody 1.0: cadence 0 keeps the input length  (in 9.28s, out 9.28s; cadence 1 -> 8.40s)
+PASS  cadence 1 slows a rushed take toward a slow voice  (rushed take 8.24s: cadence 0 -> 8.24s, cadence 1 -> 8.72s (+6%))
+INFO  melody level vs pitch spread (no run-to-run baseline for this measure)  (pitch spread (SD, semitones): m0.0=4.78, m0.5=4.56, m1.0=3.86; input 5.07. Whose melody it sounds like needs ears)
